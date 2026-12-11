@@ -1,8 +1,6 @@
 <? include ("include/cabeca.php"); ?>
 <h1>Policarbonato Residencial</h1><hr>
-<img src="css/vitrine_01.jpg" border="1" align="left"> <h2>Policarbonato Residencial</h2>
-
-<p>O <strong>Policarbonato Residencial</strong> é uma excelente solução para quem deseja proteger e valorizar os ambientes da casa, proporcionando iluminação natural, resistência e um visual moderno. Versátil e funcional, pode ser utilizado em diferentes espaços residenciais, oferecendo proteção contra chuva e sol sem bloquear completamente a entrada de luz.</p>
+<img src="css/vitrine_01.jpg" border="1" align="left"><p>O <strong>Policarbonato Residencial</strong> é uma excelente solução para quem deseja proteger e valorizar os ambientes da casa, proporcionando iluminação natural, resistência e um visual moderno. Versátil e funcional, pode ser utilizado em diferentes espaços residenciais, oferecendo proteção contra chuva e sol sem bloquear completamente a entrada de luz.</p>
 
 <p>Indicado para coberturas de garagens, varandas, quintais, corredores, áreas gourmet, jardins, pergolados e espaços de lazer, o policarbonato permite criar ambientes mais agradáveis, iluminados e protegidos.</p>
 
