@@ -4,9 +4,9 @@
 <table width="100%">
 <tr>
   <td class="plano-hospedar">&nbsp;</td>
-  <td><b>Plano Básico</b></td>
-  <td class="plano-hospedar"><b>Plano Multi</b></td>
-  <td><b>Plano Mega</b></td>
-  <td class="plano-hospedar"><b>Plano Mega</b></td>
+  <td>&nbsp;</td>
+  <td class="plano-hospedar">&nbsp;</td>
+  <td>&nbsp;</td>
+  <td class="plano-hospedar">&nbsp;</td>
 </tr>
 </table><? include ("include/rodape.php"); ?>
